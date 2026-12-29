@@ -1,7 +1,7 @@
 <h1>Hi, I'm Nate! <br/><a 
 
 
-<h2> IT Projects:</h2>
+<h2> Cloud Projects:</h2>
 
 - <b>Security Awareness Training and Phishing Campaign</b>
   - [A proposal to address phishing-related security breaches, this proposal recommends launching a phishing email campaign, explaining how to respond to them, and providing security awareness training](https://westerngovernorsuniversity-my.sharepoint.com/:w:/g/personal/nsitom5_wgu_edu/IQBL2T75CoW1SIcHvcxP9F3LAWAvXe9UHcUajzPCtTTkrYY?e=EHcjOf)
